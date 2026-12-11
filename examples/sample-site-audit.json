@@ -1,0 +1,137 @@
+{
+  "score": 84.8,
+  "band": "Strong",
+  "categories": {
+    "ai_crawler_access": {
+      "label": "AI crawler access",
+      "points": 12.8,
+      "max": 14,
+      "findings": [
+        "11/12 known AI crawlers allowed by robots.txt.",
+        "Blocked: GPTBot"
+      ],
+      "fixes": [
+        "Remove the blanket Disallow for AI crawlers you want indexing your content (GPTBot\u2026) or scope it to private paths only."
+      ]
+    },
+    "llms_txt": {
+      "label": "llms.txt",
+      "points": 0,
+      "max": 6,
+      "findings": [
+        "No llms.txt found."
+      ],
+      "fixes": [
+        "Add /llms.txt: a short plain-text summary of who you are, what you offer, and links to key pages."
+      ]
+    },
+    "structured_data": {
+      "label": "Structured data",
+      "points": 12,
+      "max": 14,
+      "findings": [
+        "2 JSON-LD block(s); types: FAQPage, MedicalClinic."
+      ],
+      "fixes": []
+    },
+    "titles_descriptions": {
+      "label": "Titles & descriptions",
+      "points": 11,
+      "max": 11,
+      "findings": [
+        "Title: 'Riverside Community Clinic \u2014 Affordable Primary Care in Riverside'"
+      ],
+      "fixes": []
+    },
+    "content_depth": {
+      "label": "Content depth",
+      "points": 6,
+      "max": 8,
+      "findings": [
+        "~224 words of visible copy across 5 paragraphs."
+      ],
+      "fixes": [
+        "Add substantive copy: what you do, who you serve, and how to reach you (300+ words on key pages)."
+      ]
+    },
+    "freshness": {
+      "label": "Freshness",
+      "points": 4,
+      "max": 6,
+      "findings": [
+        "Machine-readable modified/published date present."
+      ],
+      "fixes": []
+    },
+    "trust_signals": {
+      "label": "Trust signals",
+      "points": 6,
+      "max": 6,
+      "findings": [],
+      "fixes": []
+    },
+    "ai_discovery": {
+      "label": "AI discovery & listings",
+      "points": 3,
+      "max": 3,
+      "findings": [
+        "sitemap.xml reachable."
+      ],
+      "fixes": []
+    },
+    "brand_consistency": {
+      "label": "Brand consistency",
+      "points": 12,
+      "max": 12,
+      "findings": [
+        "og:site_name: 'Riverside Community Clinic'"
+      ],
+      "fixes": []
+    },
+    "quotable_answers": {
+      "label": "Quotable answers",
+      "points": 18,
+      "max": 20,
+      "findings": [
+        "FAQPage schema present.",
+        "3 question-style heading(s)."
+      ],
+      "fixes": []
+    }
+  },
+  "top_fixes": [
+    {
+      "category": "llms.txt",
+      "points_at_stake": 6,
+      "fix": "Add /llms.txt: a short plain-text summary of who you are, what you offer, and links to key pages."
+    },
+    {
+      "category": "Content depth",
+      "points_at_stake": 2,
+      "fix": "Add substantive copy: what you do, who you serve, and how to reach you (300+ words on key pages)."
+    },
+    {
+      "category": "AI crawler access",
+      "points_at_stake": 1.2,
+      "fix": "Remove the blanket Disallow for AI crawlers you want indexing your content (GPTBot\u2026) or scope it to private paths only."
+    }
+  ],
+  "all_fixes": [
+    {
+      "category": "llms.txt",
+      "points_at_stake": 6,
+      "fix": "Add /llms.txt: a short plain-text summary of who you are, what you offer, and links to key pages."
+    },
+    {
+      "category": "Content depth",
+      "points_at_stake": 2,
+      "fix": "Add substantive copy: what you do, who you serve, and how to reach you (300+ words on key pages)."
+    },
+    {
+      "category": "AI crawler access",
+      "points_at_stake": 1.2,
+      "fix": "Remove the blanket Disallow for AI crawlers you want indexing your content (GPTBot\u2026) or scope it to private paths only."
+    }
+  ],
+  "url": "(local fixture)"
+}

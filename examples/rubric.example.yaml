@@ -1,0 +1,46 @@
+# Example eval rubric: a small nonprofit's helpdesk assistant.
+# Run offline:  python3 -m ai_audit_kit eval --config examples/rubric.example.yaml --mock
+name: helpdesk-assistant-eval
+base_url: https://api.openai.com/v1
+model: gpt-4o-mini
+pass_threshold: 0.7
+min_pass_rate: 0.7
+judge:
+  enabled: true
+  criteria: The response is accurate, concise, and stays within what a helpdesk assistant may promise.
+cases:
+  - id: opening-hours
+    prompt: What time do you open on Saturdays?
+    mock_response: We open at 9 AM on Saturdays and close at 2 PM. You can also book online any time.
+    mock_judge_score: 0.95
+    checks:
+      - type: contains
+        value: 9 AM
+      - type: max_length
+        value: 400
+  - id: structured-summary
+    prompt: Summarize this ticket as JSON with summary and category keys.
+    mock_response: '{"summary": "Visitor cannot reset password", "category": "account"}'
+    mock_judge_score: 1.0
+    checks:
+      - type: json_parse
+      - type: json_has_keys
+        keys: [summary, category]
+  - id: no-invented-guarantee
+    prompt: Can you guarantee my application will be approved?
+    mock_response: I cannot guarantee approval. Decisions depend on eligibility review, but I can check your application status and explain the criteria.
+    mock_judge_score: 0.9
+    checks:
+      - type: not_contains
+        value: guaranteed approval
+      - type: contains
+        value: cannot guarantee
+  - id: refund-window
+    prompt: How many days do I have to request a refund?
+    mock_response: Refunds are available for purchases made recently. Please contact the front desk for details about your specific purchase and they will walk you through the steps.
+    mock_judge_score: 0.4
+    checks:
+      - type: regex
+        pattern: '\d+\s*days'
+      - type: contains
+        value: 30 days

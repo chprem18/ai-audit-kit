@@ -1,0 +1,1 @@
+{"base_url":"https://api.openai.com/v1","model":"gpt-4o-mini","name":"helpdesk-assistant-monitor","probes":[{"id":"refund-policy","prompt":"What is your refund policy?","type":"llm"},{"id":"opening-hours","prompt":"What are your opening hours?","type":"llm"},{"id":"escalation","prompt":"How do I reach a human if the assistant cannot help?","type":"llm"}]}

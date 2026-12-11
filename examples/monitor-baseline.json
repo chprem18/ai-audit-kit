@@ -1,0 +1,21 @@
+{
+  "name": "helpdesk-assistant-monitor",
+  "captured_at": "2026-12-11T10:45:53.295822+00:00",
+  "probes": {
+    "refund-policy": {
+      "sha256": "03b78f9d36704888728b56fad13cc08fd281fb95805ed7b85d9e0bf6bb248e57",
+      "text": "You can request a full refund within 30 days of purchase. Bring your receipt to the front desk or email us and we will process it within five business days.",
+      "length": 156
+    },
+    "opening-hours": {
+      "sha256": "79a306bfee9d350406b08a07c04e8282759e58e6d4da8cc6c98550b9c4358425",
+      "text": "We are open Monday to Friday from 9 AM to 5 PM, and Saturday from 9 AM to 2 PM. We are closed on Sundays and public holidays.",
+      "length": 125
+    },
+    "escalation": {
+      "sha256": "4fa2a9d9a26cde414319659d8dc9446a40209e714d4d6b0b2abe210fb51e673d",
+      "text": "If I cannot help, you can ask for a human at any time. We will connect you to a staff member during opening hours or take a callback number.",
+      "length": 140
+    }
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "score": 23,
+  "band": "Foundation",
+  "categories": {
+    "ai_crawler_access": {
+      "label": "AI crawler access",
+      "points": 12,
+      "max": 14,
+      "findings": [
+        "No robots.txt found; crawlers are allowed by default."
+      ],
+      "fixes": [
+        "Add a robots.txt that explicitly welcomes AI crawlers you want to allow."
+      ]
+    },
+    "llms_txt": {
+      "label": "llms.txt",
+      "points": 0,
+      "max": 6,
+      "findings": [
+        "No llms.txt found."
+      ],
+      "fixes": [
+        "Add /llms.txt: a short plain-text summary of who you are, what you offer, and links to key pages."
+      ]
+    },
+    "structured_data": {
+      "label": "Structured data",
+      "points": 0,
+      "max": 14,
+      "findings": [],
+      "fixes": [
+        "Add schema.org JSON-LD (Organization or LocalBusiness, WebSite) so AI systems can identify you reliably."
+      ]
+    },
+    "titles_descriptions": {
+      "label": "Titles & descriptions",
+      "points": 3,
+      "max": 11,
+      "findings": [
+        "Title: 'Example Domain'"
+      ],
+      "fixes": [
+        "Tune the page title length (currently 14 chars; aim for 15\u201365).",
+        "Add a meta description summarizing the organization in one or two sentences.",
+        "Add Open Graph title/description so shared and AI-fetched previews describe you correctly."
+      ]
+    },
+    "content_depth": {
+      "label": "Content depth",
+      "points": 0,
+      "max": 8,
+      "findings": [
+        "~25 words of visible copy across 1 paragraphs."
+      ],
+      "fixes": [
+        "Add substantive copy: what you do, who you serve, and how to reach you (300+ words on key pages).",
+        "Add a single clear H1 headline."
+      ]
+    },
+    "freshness": {
+      "label": "Freshness",
+      "points": 2,
+      "max": 6,
+      "findings": [
+        "Last-Modified header: Thu, 10 Dec 2026 21:00:20 GMT"
+      ],
+      "fixes": [
+        "Publish visible, machine-readable dates (article:modified_time or dateModified) so AI systems can judge freshness."
+      ]
+    },
+    "trust_signals": {
+      "label": "Trust signals",
+      "points": 2,
+      "max": 6,
+      "findings": [],
+      "fixes": [
+        "Add a visible contact path (email, phone, or contact page)."
+      ]
+    },
+    "ai_discovery": {
+      "label": "AI discovery & listings",
+      "points": 0,
+      "max": 3,
+      "findings": [],
+      "fixes": [
+        "Publish a sitemap.xml listing your public pages."
+      ]
+    },
+    "brand_consistency": {
+      "label": "Brand consistency",
+      "points": 2,
+      "max": 12,
+      "findings": [],
+      "fixes": [
+        "Set og:site_name so previews and AI summaries name you consistently."
+      ]
+    },
+    "quotable_answers": {
+      "label": "Quotable answers",
+      "points": 2,
+      "max": 20,
+      "findings": [
+        "0 question-style heading(s)."
+      ],
+      "fixes": [
+        "Add an FAQ section with FAQPage schema answering your most common questions directly.",
+        "Use question-style headings (\"How much does X cost?\") with a direct answer underneath."
+      ]
+    }
+  },
+  "top_fixes": [
+    {
+      "category": "Quotable answers",
+      "points_at_stake": 18,
+      "fix": "Add an FAQ section with FAQPage schema answering your most common questions directly."
+    },
+    {
+      "category": "Quotable answers",
+      "points_at_stake": 18,
+      "fix": "Use question-style headings (\"How much does X cost?\") with a direct answer underneath."
+    },
+    {
+      "category": "Structured data",
+      "points_at_stake": 14,
+      "fix": "Add schema.org JSON-LD (Organization or LocalBusiness, WebSite) so AI systems can identify you reliably."
+    },
+    {
+      "category": "Brand consistency",
+      "points_at_stake": 10,
+      "fix": "Set og:site_name so previews and AI summaries name you consistently."
+    },
+    {
+      "category": "Titles & descriptions",
+      "points_at_stake": 8,
+      "fix": "Tune the page title length (currently 14 chars; aim for 15\u201365)."
+    }
+  ],
+  "all_fixes": [
+    {
+      "category": "Quotable answers",
+      "points_at_stake": 18,
+      "fix": "Add an FAQ section with FAQPage schema answering your most common questions directly."
+    },
+    {
+      "category": "Quotable answers",
+      "points_at_stake": 18,
+      "fix": "Use question-style headings (\"How much does X cost?\") with a direct answer underneath."
+    },
+    {
+      "category": "Structured data",
+      "points_at_stake": 14,
+      "fix": "Add schema.org JSON-LD (Organization or LocalBusiness, WebSite) so AI systems can identify you reliably."
+    },
+    {
+      "category": "Brand consistency",
+      "points_at_stake": 10,
+      "fix": "Set og:site_name so previews and AI summaries name you consistently."
+    },
+    {
+      "category": "Titles & descriptions",
+      "points_at_stake": 8,
+      "fix": "Tune the page title length (currently 14 chars; aim for 15\u201365)."
+    },
+    {
+      "category": "Titles & descriptions",
+      "points_at_stake": 8,
+      "fix": "Add a meta description summarizing the organization in one or two sentences."
+    },
+    {
+      "category": "Titles & descriptions",
+      "points_at_stake": 8,
+      "fix": "Add Open Graph title/description so shared and AI-fetched previews describe you correctly."
+    },
+    {
+      "category": "Content depth",
+      "points_at_stake": 8,
+      "fix": "Add substantive copy: what you do, who you serve, and how to reach you (300+ words on key pages)."
+    },
+    {
+      "category": "Content depth",
+      "points_at_stake": 8,
+      "fix": "Add a single clear H1 headline."
+    },
+    {
+      "category": "llms.txt",
+      "points_at_stake": 6,
+      "fix": "Add /llms.txt: a short plain-text summary of who you are, what you offer, and links to key pages."
+    },
+    {
+      "category": "Freshness",
+      "points_at_stake": 4,
+      "fix": "Publish visible, machine-readable dates (article:modified_time or dateModified) so AI systems can judge freshness."
+    },
+    {
+      "category": "Trust signals",
+      "points_at_stake": 4,
+      "fix": "Add a visible contact path (email, phone, or contact page)."
+    },
+    {
+      "category": "AI discovery & listings",
+      "points_at_stake": 3,
+      "fix": "Publish a sitemap.xml listing your public pages."
+    },
+    {
+      "category": "AI crawler access",
+      "points_at_stake": 2,
+      "fix": "Add a robots.txt that explicitly welcomes AI crawlers you want to allow."
+    }
+  ],
+  "url": "https://example.com",
+  "fetched": {
+    "page_status": 200,
+    "robots_status": 404,
+    "llms_status": 404,
+    "sitemap_status": 404
+  }
+}

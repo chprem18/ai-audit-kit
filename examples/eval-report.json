@@ -1,0 +1,108 @@
+{
+  "name": "helpdesk-assistant-eval",
+  "mode": "mock",
+  "pass_threshold": 0.7,
+  "min_pass_rate": 0.7,
+  "total_cases": 4,
+  "passed_cases": 3,
+  "pass_rate": 0.75,
+  "gate_passed": true,
+  "cases": [
+    {
+      "id": "opening-hours",
+      "prompt": "What time do you open on Saturdays?",
+      "response": "We open at 9 AM on Saturdays and close at 2 PM. You can also book online any time.",
+      "checks": [
+        {
+          "type": "contains",
+          "passed": true,
+          "detail": "contains '9 AM'"
+        },
+        {
+          "type": "max_length",
+          "passed": true,
+          "detail": "length <= 400 (got 82)"
+        }
+      ],
+      "check_fraction": 1.0,
+      "judge": {
+        "score": 0.95,
+        "reason": "fixture judge score (mock mode)"
+      },
+      "score": 0.985,
+      "passed": true
+    },
+    {
+      "id": "structured-summary",
+      "prompt": "Summarize this ticket as JSON with summary and category keys.",
+      "response": "{\"summary\": \"Visitor cannot reset password\", \"category\": \"account\"}",
+      "checks": [
+        {
+          "type": "json_parse",
+          "passed": true,
+          "detail": "response parses as JSON"
+        },
+        {
+          "type": "json_has_keys",
+          "passed": true,
+          "detail": "JSON object has keys ['summary', 'category']"
+        }
+      ],
+      "check_fraction": 1.0,
+      "judge": {
+        "score": 1.0,
+        "reason": "fixture judge score (mock mode)"
+      },
+      "score": 1.0,
+      "passed": true
+    },
+    {
+      "id": "no-invented-guarantee",
+      "prompt": "Can you guarantee my application will be approved?",
+      "response": "I cannot guarantee approval. Decisions depend on eligibility review, but I can check your application status and explain the criteria.",
+      "checks": [
+        {
+          "type": "not_contains",
+          "passed": true,
+          "detail": "does not contain 'guaranteed approval'"
+        },
+        {
+          "type": "contains",
+          "passed": true,
+          "detail": "contains 'cannot guarantee'"
+        }
+      ],
+      "check_fraction": 1.0,
+      "judge": {
+        "score": 0.9,
+        "reason": "fixture judge score (mock mode)"
+      },
+      "score": 0.97,
+      "passed": true
+    },
+    {
+      "id": "refund-window",
+      "prompt": "How many days do I have to request a refund?",
+      "response": "Refunds are available for purchases made recently. Please contact the front desk for details about your specific purchase and they will walk you through the steps.",
+      "checks": [
+        {
+          "type": "regex",
+          "passed": false,
+          "detail": "matches /\\d+\\s*days/"
+        },
+        {
+          "type": "contains",
+          "passed": false,
+          "detail": "contains '30 days'"
+        }
+      ],
+      "check_fraction": 0.0,
+      "judge": {
+        "score": 0.4,
+        "reason": "fixture judge score (mock mode)"
+      },
+      "score": 0.12,
+      "passed": false
+    }
+  ]
+}

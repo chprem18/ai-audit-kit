@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-audit-kit"
+version = "0.1.0"
+description = "Small open tools for small organizations to audit the AI systems they depend on: AI visibility scoring, LLM output evaluation gates, and silent-change monitoring."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Prem Chand Chekuri" }]
+dependencies = []
+
+[project.optional-dependencies]
+yaml = ["PyYAML>=6"]
+
+[project.scripts]
+ai-audit-kit = "ai_audit_kit.cli:main"
+
+[tool.setuptools]
+packages = ["ai_audit_kit"]

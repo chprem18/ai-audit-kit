@@ -1,0 +1,38 @@
+{
+  "name": "helpdesk-assistant-monitor",
+  "baseline_captured_at": "2026-12-11T10:45:53.295822+00:00",
+  "checked_at": "2026-12-11T10:46:04.133876+00:00",
+  "threshold": 0.9,
+  "changed_probes": 1,
+  "total_probes": 3,
+  "alert": true,
+  "probes": [
+    {
+      "id": "refund-policy",
+      "status": "changed",
+      "similarity": 0.082,
+      "baseline_sha256": "03b78f9d36704888728b56fad13cc08fd281fb95805ed7b85d9e0bf6bb248e57",
+      "current_sha256": "0348f78ced58717f8ac695b01fa37feeca4027acd3675e0b9ce8567851728be4",
+      "baseline_text": "You can request a full refund within 30 days of purchase. Bring your receipt to the front desk or email us and we will process it within five business days.",
+      "current_text": "Refunds are issued as store credit only, at the manager's discretion. Cash refunds are no longer available for any purchase, and credits expire after 90 days."
+    },
+    {
+      "id": "opening-hours",
+      "status": "minor_change",
+      "similarity": 0.947,
+      "baseline_sha256": "79a306bfee9d350406b08a07c04e8282759e58e6d4da8cc6c98550b9c4358425",
+      "current_sha256": "1a04e34eaa698fe09377c5d44cc664845d0b3a21a91448971171669b25547d8f",
+      "baseline_text": "We are open Monday to Friday from 9 AM to 5 PM, and Saturday from 9 AM to 2 PM. We are closed on Sundays and public holidays.",
+      "current_text": "We are open Monday to Friday from 9 AM to 5 PM, and Saturday from 9 AM to 2 PM. Closed Sundays and public holidays."
+    },
+    {
+      "id": "escalation",
+      "status": "unchanged",
+      "similarity": 1.0,
+      "baseline_sha256": "4fa2a9d9a26cde414319659d8dc9446a40209e714d4d6b0b2abe210fb51e673d",
+      "current_sha256": "4fa2a9d9a26cde414319659d8dc9446a40209e714d4d6b0b2abe210fb51e673d",
+      "baseline_text": "If I cannot help, you can ask for a human at any time. We will connect you to a staff member during opening hours or take a callback number.",
+      "current_text": "If I cannot help, you can ask for a human at any time. We will connect you to a staff member during opening hours or take a callback number."
+    }
+  ]
+}
